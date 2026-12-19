@@ -155,10 +155,6 @@ Each `IMG` line shows: image index, true label, predicted label, instructions us
 4. Fuse requantization into the instruction flow to attack the next bottleneck.
 5. Scale up to a larger TinyML network (for example, MLPerf Tiny).
 
-## Development notes
-
-I built this project with the help of an AI assistant and then ran, verified and studied it myself. All reported numbers come from the scripts in this repository and can be reproduced with the steps above.
-
 ## References
 
 * RISC-V ISA specification: base integer ISA, M extension, custom extension space.
