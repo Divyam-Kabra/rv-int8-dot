@@ -1,0 +1,7 @@
+spike-src/
+sw/build/
+sw/build_trace/
+__pycache__/
+*.pyc
+*.zip
+results/runs/trace.tmp

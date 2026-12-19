@@ -1,0 +1,5 @@
+float_test_acc 0.9756
+int8_test_acc 0.9756
+n_test 450
+int8_acc_on_embedded 0.9600
+n_embedded 100

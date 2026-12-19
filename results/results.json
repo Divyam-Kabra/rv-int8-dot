@@ -1,0 +1,452 @@
+{
+  "variants": {
+    "scalar_O2": {
+      "ovh": 1,
+      "done": true,
+      "bit_exact": true,
+      "correct": 96,
+      "n": 100,
+      "instr_per_image": 348459.66,
+      "stage_per_image": {
+        "im2col1": 3073.0,
+        "conv1": 23698.81,
+        "im2col2": 1505.0,
+        "conv2": 307980.2,
+        "pool": 2005.65,
+        "fc": 10197.0
+      },
+      "class_mix_per_image": {
+        "im2col1": {
+          "alu": 998.0,
+          "store": 709.0,
+          "load": 490.0,
+          "branch": 809.0,
+          "mul": 64.0
+        },
+        "conv1": {
+          "alu": 16854.333333333332,
+          "store": 526.0,
+          "branch": 1188.3333333333333,
+          "load": 653.0,
+          "mul": 4480.0
+        },
+        "im2col2": {
+          "alu": 163.0,
+          "load": 648.0,
+          "store": 648.0,
+          "branch": 43.0
+        },
+        "conv2": {
+          "alu": 137359.0,
+          "store": 582.0,
+          "branch": 43275.0,
+          "mul": 42660.0,
+          "load": 84102.0
+        },
+        "pool": {
+          "alu": 611.6666666666666,
+          "store": 147.0,
+          "branch": 667.6666666666666,
+          "mul": 3.0,
+          "load": 579.0
+        },
+        "fc": {
+          "alu": 4401.0,
+          "load": 2890.0,
+          "mul": 1440.0,
+          "branch": 1451.0,
+          "store": 10.0
+        }
+      },
+      "class_total_per_image": {
+        "alu": 160387.0,
+        "store": 2622.0,
+        "load": 89362.0,
+        "branch": 47434.0,
+        "mul": 48647.0
+      },
+      "energy_nJ_per_image": {
+        "low": 1676.8637999999999,
+        "mid": 2722.2198000000003,
+        "high": 4116.0278
+      },
+      "speedup_instr_vs_best_baseline": 0.7821727771874655,
+      "energy_ratio_mid_vs_best_baseline": 0.829894852722767
+    },
+    "scalar_O3U": {
+      "ovh": 1,
+      "done": true,
+      "bit_exact": true,
+      "correct": 96,
+      "n": 100,
+      "instr_per_image": 348274.26,
+      "stage_per_image": {
+        "im2col1": 3297.0,
+        "conv1": 23698.81,
+        "im2col2": 1114.0,
+        "conv2": 307980.2,
+        "pool": 2009.25,
+        "fc": 10175.0
+      },
+      "class_mix_per_image": {
+        "im2col1": {
+          "alu": 1099.0,
+          "store": 696.0,
+          "load": 493.0,
+          "branch": 942.0,
+          "mul": 64.0
+        },
+        "conv1": {
+          "alu": 16854.333333333332,
+          "store": 526.0,
+          "branch": 1188.3333333333333,
+          "load": 653.0,
+          "mul": 4480.0
+        },
+        "im2col2": {
+          "alu": 24.0,
+          "load": 432.0,
+          "store": 648.0,
+          "branch": 7.0
+        },
+        "conv2": {
+          "alu": 137359.0,
+          "store": 582.0,
+          "branch": 43275.0,
+          "mul": 42660.0,
+          "load": 84102.0
+        },
+        "pool": {
+          "alu": 599.6666666666666,
+          "branch": 690.6666666666666,
+          "load": 576.0,
+          "store": 144.0
+        },
+        "fc": {
+          "alu": 4399.0,
+          "load": 2880.0,
+          "mul": 1440.0,
+          "branch": 1441.0,
+          "store": 10.0
+        }
+      },
+      "class_total_per_image": {
+        "alu": 160335.0,
+        "store": 2606.0,
+        "load": 89136.0,
+        "branch": 47544.0,
+        "mul": 48644.0
+      },
+      "energy_nJ_per_image": {
+        "low": 1675.0892999999999,
+        "mid": 2719.8842999999997,
+        "high": 4112.9443
+      },
+      "speedup_instr_vs_best_baseline": 0.7825891583259698,
+      "energy_ratio_mid_vs_best_baseline": 0.8306074637071881
+    },
+    "scalar_U4": {
+      "ovh": 1,
+      "done": true,
+      "bit_exact": true,
+      "correct": 96,
+      "n": 100,
+      "instr_per_image": 272555.66,
+      "stage_per_image": {
+        "im2col1": 3073.0,
+        "conv1": 23571.81,
+        "im2col2": 1505.0,
+        "conv2": 234725.2,
+        "pool": 2005.65,
+        "fc": 7675.0
+      },
+      "class_mix_per_image": {
+        "im2col1": {
+          "alu": 998.0,
+          "store": 709.0,
+          "load": 490.0,
+          "branch": 809.0,
+          "mul": 64.0
+        },
+        "conv1": {
+          "alu": 16727.333333333332,
+          "store": 526.0,
+          "branch": 1188.3333333333333,
+          "load": 653.0,
+          "mul": 4480.0
+        },
+        "im2col2": {
+          "alu": 163.0,
+          "load": 648.0,
+          "store": 648.0,
+          "branch": 43.0
+        },
+        "conv2": {
+          "alu": 95238.0,
+          "store": 585.0,
+          "branch": 12171.0,
+          "load": 84105.0,
+          "mul": 42624.0
+        },
+        "pool": {
+          "alu": 611.6666666666666,
+          "store": 147.0,
+          "branch": 667.6666666666666,
+          "mul": 3.0,
+          "load": 579.0
+        },
+        "fc": {
+          "alu": 2953.0,
+          "store": 13.0,
+          "load": 2893.0,
+          "mul": 1440.0,
+          "branch": 371.0
+        }
+      },
+      "class_total_per_image": {
+        "alu": 116691.0,
+        "store": 2628.0,
+        "load": 89368.0,
+        "branch": 15250.0,
+        "mul": 48611.0
+      },
+      "energy_nJ_per_image": {
+        "low": 1441.5122000000001,
+        "mid": 2259.1562000000004,
+        "high": 3349.3482000000004
+      },
+      "speedup_instr_vs_best_baseline": 1.0,
+      "energy_ratio_mid_vs_best_baseline": 1.0
+    },
+    "custom_O2": {
+      "ovh": 1,
+      "done": true,
+      "bit_exact": true,
+      "correct": 96,
+      "n": 100,
+      "instr_per_image": 106823.95,
+      "stage_per_image": {
+        "im2col1": 3073.0,
+        "conv1": 18079.1,
+        "im2col2": 1505.0,
+        "conv2": 79884.2,
+        "pool": 2005.65,
+        "fc": 2277.0
+      },
+      "class_mix_per_image": {
+        "im2col1": {
+          "alu": 998.0,
+          "store": 709.0,
+          "load": 490.0,
+          "branch": 809.0,
+          "mul": 64.0
+        },
+        "conv1": {
+          "alu": 9169.333333333334,
+          "store": 516.0,
+          "branch": 1666.3333333333333,
+          "mul": 1088.0,
+          "load": 4100.0,
+          "mac4": 1536.0
+        },
+        "im2col2": {
+          "alu": 163.0,
+          "load": 648.0,
+          "store": 648.0,
+          "branch": 43.0
+        },
+        "conv2": {
+          "alu": 33679.0,
+          "store": 582.0,
+          "branch": 12171.0,
+          "mul": 1188.0,
+          "load": 21894.0,
+          "mac4": 10368.0
+        },
+        "pool": {
+          "alu": 611.6666666666666,
+          "store": 147.0,
+          "branch": 667.6666666666666,
+          "mul": 3.0,
+          "load": 579.0
+        },
+        "fc": {
+          "alu": 801.0,
+          "load": 730.0,
+          "mac4": 360.0,
+          "branch": 371.0,
+          "store": 10.0
+        }
+      },
+      "class_total_per_image": {
+        "alu": 45422.0,
+        "store": 2612.0,
+        "load": 28441.0,
+        "branch": 15727.999999999998,
+        "mul": 2343.0,
+        "mac4": 12264.0
+      },
+      "energy_nJ_per_image": {
+        "low": 501.9505,
+        "mid": 822.3805,
+        "high": 1249.6205
+      },
+      "speedup_instr_vs_best_baseline": 2.5514471239829644,
+      "energy_ratio_mid_vs_best_baseline": 2.747093589889352
+    },
+    "custom_O3U": {
+      "ovh": 1,
+      "done": true,
+      "bit_exact": true,
+      "correct": 96,
+      "n": 100,
+      "instr_per_image": 73800.55,
+      "stage_per_image": {
+        "im2col1": 3297.0,
+        "conv1": 18079.1,
+        "im2col2": 1114.0,
+        "conv2": 47046.2,
+        "pool": 2009.25,
+        "fc": 2255.0
+      },
+      "class_mix_per_image": {
+        "im2col1": {
+          "alu": 1099.0,
+          "store": 696.0,
+          "load": 493.0,
+          "branch": 942.0,
+          "mul": 64.0
+        },
+        "conv1": {
+          "alu": 9169.333333333334,
+          "store": 516.0,
+          "branch": 1666.3333333333333,
+          "mul": 1088.0,
+          "load": 4100.0,
+          "mac4": 1536.0
+        },
+        "im2col2": {
+          "alu": 24.0,
+          "load": 432.0,
+          "store": 648.0,
+          "branch": 7.0
+        },
+        "conv2": {
+          "alu": 11213.0,
+          "store": 580.0,
+          "branch": 1803.0,
+          "mul": 1188.0,
+          "load": 21892.0,
+          "mac4": 10368.0
+        },
+        "pool": {
+          "alu": 599.6666666666666,
+          "branch": 690.6666666666666,
+          "load": 576.0,
+          "store": 144.0
+        },
+        "fc": {
+          "alu": 799.0,
+          "load": 720.0,
+          "mac4": 360.0,
+          "branch": 361.0,
+          "store": 10.0
+        }
+      },
+      "class_total_per_image": {
+        "alu": 22904.000000000004,
+        "store": 2594.0,
+        "load": 28213.0,
+        "branch": 5470.0,
+        "mul": 2340.0,
+        "mac4": 12264.0
+      },
+      "energy_nJ_per_image": {
+        "low": 398.3586,
+        "mid": 619.7135999999999,
+        "high": 914.8536
+      },
+      "speedup_instr_vs_best_baseline": 3.6931386012705865,
+      "energy_ratio_mid_vs_best_baseline": 3.645484301135235
+    },
+    "custom_U4": {
+      "ovh": 1,
+      "done": true,
+      "bit_exact": true,
+      "correct": 96,
+      "n": 100,
+      "instr_per_image": 73196.95,
+      "stage_per_image": {
+        "im2col1": 3073.0,
+        "conv1": 18079.1,
+        "im2col2": 1505.0,
+        "conv2": 47056.2,
+        "pool": 2005.65,
+        "fc": 1478.0
+      },
+      "class_mix_per_image": {
+        "im2col1": {
+          "alu": 998.0,
+          "store": 709.0,
+          "load": 490.0,
+          "branch": 809.0,
+          "mul": 64.0
+        },
+        "conv1": {
+          "alu": 9169.333333333334,
+          "store": 516.0,
+          "branch": 1666.3333333333333,
+          "mul": 1088.0,
+          "load": 4100.0,
+          "mac4": 1536.0
+        },
+        "im2col2": {
+          "alu": 163.0,
+          "load": 648.0,
+          "store": 648.0,
+          "branch": 43.0
+        },
+        "conv2": {
+          "alu": 11213.0,
+          "store": 585.0,
+          "branch": 1803.0,
+          "mul": 1188.0,
+          "load": 21897.0,
+          "mac4": 10368.0
+        },
+        "pool": {
+          "alu": 611.6666666666666,
+          "store": 147.0,
+          "branch": 667.6666666666666,
+          "mul": 3.0,
+          "load": 579.0
+        },
+        "fc": {
+          "alu": 264.0,
+          "store": 14.0,
+          "load": 734.0,
+          "mac4": 360.0,
+          "branch": 101.0
+        }
+      },
+      "class_total_per_image": {
+        "alu": 22419.000000000004,
+        "store": 2619.0,
+        "load": 28448.0,
+        "branch": 5090.0,
+        "mul": 2343.0,
+        "mac4": 12264.0
+      },
+      "energy_nJ_per_image": {
+        "low": 397.77540000000005,
+        "mid": 617.3244,
+        "high": 910.0564
+      },
+      "speedup_instr_vs_best_baseline": 3.723593127855737,
+      "energy_ratio_mid_vs_best_baseline": 3.6595932381742897
+    }
+  },
+  "n_images": 100,
+  "best_baseline": "scalar_U4",
+  "best_custom": "custom_U4"
+}
